@@ -87,5 +87,7 @@ with tab3:
         else:
             st.info("Nenhum produto cadastrado.")
 
+
+
     if st.button("Ver histórico de vendas"):
         st.dataframe(st.session_state.historico_vendas)
